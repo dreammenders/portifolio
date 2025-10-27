@@ -1,0 +1,21 @@
+# Allow all bots to crawl this site
+User-agent: *
+Allow: /
+Disallow: /dist/
+Disallow: /*.json$
+
+# Sitemaps
+Sitemap: https://ravikiran.dev/sitemap.xml
+
+# Specific search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Respect crawl delays
+Crawl-delay: 1
+Request-rate: 1/1s

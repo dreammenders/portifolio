@@ -1,0 +1,28 @@
+{
+  "name": "Ravi Kiran Arnepalli - Senior Software Engineer Portfolio",
+  "short_name": "Ravi Kiran",
+  "description": "Senior Software Engineer with 6+ years of experience in full-stack development, .NET, React, and microservices",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#10b981",
+  "categories": ["productivity", "business"],
+  "screenshots": [
+    {
+      "src": "/mypic.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
